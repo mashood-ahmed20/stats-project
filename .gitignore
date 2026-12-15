@@ -1,0 +1,20 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# --- Node / Next.js ---
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+*.tsbuildinfo
+
+# --- Datasets (large Kaggle files, kept locally) ---
+Datasets/
+
+# --- Scratch / working files ---
+_brd_extract/
+*.log
